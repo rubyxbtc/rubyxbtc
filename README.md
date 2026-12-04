@@ -1,46 +1,56 @@
-<img src="./jakarta.jpg" width="100%" alt="An evening at the keyboard overlooking Jakarta">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/dusk.jpg">
+  <img src="./art/dusk.gif" width="100%" alt="Langit Tahta Widodo, @rubyxbtc. Backend development and applied AI in Jakarta, Indonesia.">
+</picture>
 
-<img src="./intro.svg" width="100%" alt="Langit Tahta Widodo">
+I’m Langit. I write Python backends and work on applications that call language models. Lately I’ve been looking at where requests spend their time, especially when several calls run at once.
 
-<p align="center">Backend development and applied AI · Jakarta, Indonesia</p>
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/pulse.png"><img src="./art/pulse.gif" width="30" height="30" align="absmiddle" alt=""></picture> SpanPic
 
-<img src="./wave.gif" width="25" alt="👋"> Hi, I’m Langit. I write Python backends and work on applications that call language models. When a request feels slow, I like to see the order things happened in. A log full of durations makes that surprisingly hard.
+I built [SpanPic](https://github.com/rubyxbtc/spanpic) to show how a request spends its time. Wrap a few blocks of Python, run the code, and open the timeline in a browser. The report works offline. I can drop the chart straight into a pull request.
 
-## [SpanPic](https://github.com/rubyxbtc/spanpic) <img src="./spark.gif" width="24" alt="">
+<a href="https://rubyxbtc.github.io/spanpic/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./art/compare.png">
+    <img src="./art/compare.gif" width="100%" alt="Simulated request. Fetching orders and stock together reduces elapsed time from 1,040 to 680 milliseconds.">
+  </picture>
+</a>
 
-I built SpanPic to put that picture directly in a code review. Wrap the parts of a request you care about, run it once, and open the HTML file. You can send someone the whole report or just the chart.
+In this example, the stock lookup takes 360 ms either way. Starting it earlier saves the full 360 ms. Once the calls overlap, even an instant stock lookup would still leave us waiting for orders.
 
-[<img src="./search.png" width="100%" alt="Simulated search request. Fetching orders and inventory together cuts elapsed time from 1,040 to 680 ms.">](https://rubyxbtc.github.io/spanpic/)
+**[Try the demo](https://rubyxbtc.github.io/spanpic/)** &nbsp; · &nbsp; [Python guide](https://rubyxbtc.github.io/spanpic/docs.html) &nbsp; · &nbsp; [Latest release](https://github.com/rubyxbtc/spanpic/releases/latest)
 
-In this example, neither call got faster. Starting inventory earlier saved the entire 360 ms it used to add to the request.
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/branch.png"><img src="./art/branch.gif" width="30" height="30" align="absmiddle" alt=""></picture> Open source
 
-**[Try the playground](https://rubyxbtc.github.io/spanpic/)** · [Python guide](https://rubyxbtc.github.io/spanpic/docs.html) · [Latest release](https://github.com/rubyxbtc/spanpic/releases/latest)
+**[Timing model calls and actions in mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent/pull/1075)**
 
-## Where does an agent spend its time?
+I proposed a cookbook example that records how long an agent waits for the model and how long it spends running commands. The tricky part was the last step. The environment can end a run by raising an exception, so I [save the action time in a `finally` block](https://github.com/SWE-agent/mini-swe-agent/pull/1075/files).
 
-In [mini-swe-agent PR #1075](https://github.com/SWE-agent/mini-swe-agent/pull/1075), I proposed a cookbook example that records how long the model takes to reply and how long the resulting commands take to run.
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/shell.png"><img src="./art/shell.gif" width="30" height="30" align="absmiddle" alt=""></picture> Tools I use
 
-<img src="./timing.svg" width="100%" alt="Illustrative agent step with 0.8 seconds in the model and 12.4 seconds running actions">
-
-One detail worth a look in [the patch](https://github.com/SWE-agent/mini-swe-agent/pull/1075/files) is the final step. The environment can finish the run by raising an exception, so the timer needs to stop in a `finally` block.
-
-## Tools I use
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="21" alt=""> **Python** for request handling, asyncio, FastAPI and ASGI middleware.
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="21" alt=""> **JavaScript, HTML and CSS** for interactive reports, with Canvas for image exports.
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="21" alt=""> **Git and GitHub Actions** for reviews, tests and packaging.
+| Work | Tools |
+| --- | --- |
+| APIs and concurrent requests | Python, FastAPI, ASGI, asyncio |
+| Interactive reports | JavaScript, Canvas, HTML, CSS |
+| Testing and releases | unittest, Playwright, Git, GitHub Actions |
 
 <details>
-<summary>Public activity and languages</summary>
+<summary>GitHub activity and languages</summary>
 
-<img src="./activity.svg" width="100%" alt="Dated contribution calendar, streak and languages across original public repositories">
+<img src="./activity.svg" width="100%" alt="Contribution calendar, current streak and top languages in my public repositories, excluding forks from repository totals.">
 
-[How the chart is calculated](./activity.py) · [All repositories](https://github.com/rubyxbtc?tab=repositories) · [Pull requests](https://github.com/search?q=is%3Apr+author%3Arubyxbtc&type=pullrequests)
+[How the chart is built](./activity.py)
 
 </details>
 
-If you’ve got a timing diagram that’s hard to explain, [show me a small example](https://github.com/rubyxbtc/spanpic/issues/new/choose). Made-up labels and timings are fine.
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/bloom.png"><img src="./art/bloom.gif" width="28" height="28" align="absmiddle" alt=""></picture>
+  &nbsp; <a href="https://github.com/rubyxbtc?tab=repositories">Repositories</a>
+  &nbsp; · &nbsp; <a href="https://github.com/search?q=is%3Apr+author%3Arubyxbtc&amp;type=pullrequests">Pull requests</a>
+  &nbsp; · &nbsp; <a href="https://github.com/rubyxbtc/spanpic/discussions">Discuss SpanPic</a>
+</p>
 
-<img src="./night.jpg" width="100%" alt="A sleeping cat by the window, with the Jakarta skyline in the distance">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/midnight.jpg">
+  <img src="./art/midnight.gif" width="100%" alt="Jakarta after sunset. A cat sleeps beside a closed laptop overlooking Monas.">
+</picture>

@@ -41,7 +41,7 @@ def draw(days, repos, languages):
     while days.get(cursor):
         streak += 1
         cursor -= timedelta(days=1)
-    colors = ["#26334a", "#235664", "#25867e", "#46b89e", "#9ef5cf"]
+    colors = ["#392c40", "#65445f", "#995b80", "#dd87a9", "#ffc1d2"]
     cells = []
     for day, level in sorted(days.items()):
         week, row = divmod((day - origin).days, 7)
@@ -56,18 +56,18 @@ def draw(days, repos, languages):
     forks = sum(r["forks_count"] for r in repos)
     # The small trail moves along the margin so it never obscures a day.
     trail = "".join(
-        f'<circle cx="{-i * 7}" cy="0" r="{5 - i * 0.55}" fill="#ffba80" opacity="{1 - i * 0.11}"/>'
+        f'<circle cx="{-i * 7}" cy="0" r="{5 - i * 0.55}" fill="#ffc0ce" opacity="{1 - i * 0.11}"/>'
         for i in range(7)
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="850" height="274" viewBox="0 0 850 274">
 <title>Public GitHub activity through {end}</title>
-<style>text{{font:16px system-ui,sans-serif;fill:#e3eef8}}.muted{{fill:#b6c6d9;font-size:14px}}@media(prefers-reduced-motion:reduce){{.trail{{display:none}}}}</style>
-<rect width="850" height="274" rx="14" fill="#131e31"/>
+<style>text{{font:16px system-ui,sans-serif;fill:#fff2ed}}.muted{{fill:#d7bdd6;font-size:14px}}@media(prefers-reduced-motion:reduce){{.trail{{display:none}}}}</style>
+<rect width="850" height="274" rx="14" fill="#211b29"/>
 <text x="26" y="35">{active} active days   ·   Current streak {streak} {"day" if streak == 1 else "days"}</text>
 <text class="muted" x="820" y="35" text-anchor="end">{start} to {end}</text>
 <g class="trail" transform="translate(70 58)"><g>{trail}<animateTransform attributeName="transform" type="translate" values="0 0;740 0;0 0" dur="24s" repeatCount="indefinite"/></g></g>
 {chr(10).join(cells)}
-<text x="26" y="216">{len(repos)} public repositories   ·   {stars} stars   ·   {forks} forks</text>
+<text x="26" y="216">{len(repos)} original public repositories   ·   {stars} stars   ·   {forks} forks</text>
 <text class="muted" x="26" y="246">Top languages by code size, excluding forks   ·   {langs}</text>
 </svg>\n"""
 
