@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="65" viewBox="0 0 820 65">
+<title>Langit Tahta Widodo · Jakarta, Indonesia</title>
+<text x="410" y="42" text-anchor="middle" font-family="system-ui,sans-serif" font-size="30" font-weight="650" fill="#9281c6">Langit Tahta Widodo</text>
+<path d="M370 58h80" stroke="#e69968" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dasharray" values="1 80;80 1" dur="1s" fill="freeze"/></path>
+</svg>
