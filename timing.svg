@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="174" viewBox="0 0 840 174" role="img" aria-labelledby="title desc">
+  <title id="title">Example timing for one agent step</title>
+  <desc id="desc">The model query takes 0.8 seconds. Actions take 12.4 seconds. Together the two phases take 13.2 seconds.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#171832"/><stop offset="1" stop-color="#30234b"/></linearGradient>
+    <linearGradient id="bar"><stop stop-color="#ab94f7"/><stop offset="1" stop-color="#e7a8ce"/></linearGradient>
+    <clipPath id="track"><rect x="30" y="78" width="780" height="20" rx="10"/></clipPath>
+  </defs>
+  <rect width="840" height="174" rx="16" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <text x="30" y="48" font-size="24" font-weight="bold">One agent step</text>
+    <text x="810" y="48" font-size="22" text-anchor="end" fill="#ded9f3">Example · 13.2 s total</text>
+    <g clip-path="url(#track)"><rect x="30" y="78" width="47.27" height="20" fill="#ffcc65"/><rect x="77.27" y="78" width="732.73" height="20" fill="url(#bar)"/></g>
+    <circle cx="39" cy="134" r="8" fill="#ffcc65"/><text x="58" y="142" font-size="23">Model query · 0.8 s</text>
+    <circle cx="452" cy="134" r="8" fill="#c69de4"/><text x="471" y="142" font-size="23">Actions · 12.4 s</text>
+  </g>
+</svg>
