@@ -3,26 +3,28 @@
   <img src="./art/dusk.gif" width="100%" alt="Langit Tahta Widodo, @rubyxbtc. Backend development and applied AI in Jakarta, Indonesia.">
 </picture>
 
-[English (US)](https://github.com/rubyxbtc/rubyxbtc/blob/main/README.md) · **Bahasa Indonesia**
+[English (US)](https://github.com/rubyxbtc/rubyxbtc/blob/main/README.md) · Bahasa Indonesia
 
-Saya Langit, pengembang backend di Jakarta. Saya banyak bekerja dengan Python dan TypeScript. Saat membuat aplikasi yang memakai model bahasa, saya sering ingin tahu berapa lama pengguna harus menunggu sampai jawaban mulai muncul.
+Saya Langit, pengembang backend di Jakarta. Saya banyak memakai Python dan TypeScript. Belakangan ini saya sering mengukur berapa lama pengguna menunggu sejak menekan tombol Kirim sampai kata pertama dari model muncul.
 
 **Pekerjaan dan kerja sama** · [elangblogwp@gmail.com](mailto:elangblogwp@gmail.com)
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/pulse.png"><img src="./art/pulse.gif" width="30" height="30" align="absmiddle" alt=""></picture> [SpanPic](https://github.com/rubyxbtc/spanpic)
 
-**[Coba demo](https://rubyxbtc.github.io/spanpic/?lang=id)** · [Bandingkan panggilan model](https://rubyxbtc.github.io/spanpic/?lang=id&example=ai) · [Panduan](https://rubyxbtc.github.io/spanpic/docs.html?lang=id) · [Unduhan](https://github.com/rubyxbtc/spanpic/releases/latest)
+[![SpanPic](https://rubyxbtc.github.io/spanpic/cover.jpg)](https://github.com/rubyxbtc/spanpic)
 
-Saya membuat [SpanPic](https://github.com/rubyxbtc/spanpic) untuk membandingkan dua hasil pengukuran saat meninjau kode. Dalam simulasi ini, cek stok tetap makan waktu 360 ms. Begitu cek stok berjalan bersamaan dengan pengambilan pesanan, total waktu tunggu turun dari 1.040 ke 680 ms.
+**[Coba perbandingan](https://rubyxbtc.github.io/spanpic/lab.html?lang=id#review)** · [Buka alat](https://rubyxbtc.github.io/spanpic/lab.html?lang=id) · [Unduhan](https://github.com/rubyxbtc/spanpic/releases/latest) · [Panduan](https://rubyxbtc.github.io/spanpic/docs.html?lang=id)
 
-<a href="https://rubyxbtc.github.io/spanpic/?lang=id">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./art/compare.png">
-    <img src="./art/compare.gif" width="100%" alt="Simulated request. Fetching orders and stock together reduces elapsed time from 1,040 to 680 milliseconds.">
-  </picture>
-</a>
+Saya membuat SpanPic karena sering penasaran waktu meninjau kode. Kalau sebuah request jadi lebih cepat, bagian mana yang sebenarnya berubah? Kadang dua proses hanya mulai berjalan bersamaan. Coba [geser waktu mulai salah satunya](https://rubyxbtc.github.io/spanpic/?lang=id). Di simulasi ini, waktu tunggu berkurang 360 ms.
 
-Untuk panggilan model, saya bisa melihat percobaan ulang, token, dan biaya di grafik yang sama. Laporannya bisa dibuka tanpa internet. Ringkasannya juga bisa disalin ke asisten coding.
+Sekarang di proyek yang sama ada pemindai folder dan alat pembanding tes. Saya sengaja menaruh jumlah tes yang gagal di dekat catatan waktu. Kalau separuh pekerjaan ternyata terlewat, wajar saja prosesnya lebih cepat.
+
+<details>
+<summary>Lihat simulasi dua proses yang berjalan bersamaan</summary>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/compare.png"><img src="./art/compare.gif" width="100%" alt="1,040 ms → 680 ms"></picture>
+
+</details>
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/branch.png"><img src="./art/branch.gif" width="30" height="30" align="absmiddle" alt=""></picture> Kontribusi lain
 

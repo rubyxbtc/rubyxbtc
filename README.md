@@ -3,26 +3,28 @@
   <img src="./art/dusk.gif" width="100%" alt="Langit Tahta Widodo, @rubyxbtc. Backend development and applied AI in Jakarta, Indonesia.">
 </picture>
 
-**English (US)** · [Bahasa Indonesia](https://github.com/rubyxbtc/rubyxbtc/blob/main/README.id.md)
+English (US) · [Bahasa Indonesia](https://github.com/rubyxbtc/rubyxbtc/blob/main/README.id.md)
 
-I’m Langit, a backend developer in Jakarta. I mostly work in Python and TypeScript. A question I keep coming back to when building apps with language models is how much time a user spends waiting for the first useful response.
+I’m Langit, a backend developer in Jakarta. I work mostly in Python and TypeScript. Lately I’ve been looking at the time between clicking Send and seeing the first few words of a model’s reply.
 
 **Work and collaboration** · [elangblogwp@gmail.com](mailto:elangblogwp@gmail.com)
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/pulse.png"><img src="./art/pulse.gif" width="30" height="30" align="absmiddle" alt=""></picture> [SpanPic](https://github.com/rubyxbtc/spanpic)
 
-**[Try the demo](https://rubyxbtc.github.io/spanpic/?lang=en-US)** · [Compare model calls](https://rubyxbtc.github.io/spanpic/?lang=en-US&example=ai) · [Guide](https://rubyxbtc.github.io/spanpic/docs.html?lang=en-US) · [Downloads](https://github.com/rubyxbtc/spanpic/releases/latest)
+[![SpanPic](https://rubyxbtc.github.io/spanpic/cover.jpg)](https://github.com/rubyxbtc/spanpic)
 
-I built [SpanPic](https://github.com/rubyxbtc/spanpic) so I could put two runs side by side in a code review. In the example below, the stock lookup takes 360 ms in both runs. Just starting it alongside the orders request cuts the wait from 1,040 to 680 ms. The timings are simulated.
+**[Try the comparison](https://rubyxbtc.github.io/spanpic/lab.html?lang=en-US#review)** · [Open workbench](https://rubyxbtc.github.io/spanpic/lab.html?lang=en-US) · [Downloads](https://github.com/rubyxbtc/spanpic/releases/latest) · [Guide](https://rubyxbtc.github.io/spanpic/docs.html?lang=en-US)
 
-<a href="https://rubyxbtc.github.io/spanpic/?lang=en-US">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./art/compare.png">
-    <img src="./art/compare.gif" width="100%" alt="Simulated request. Fetching orders and stock together reduces elapsed time from 1,040 to 680 milliseconds.">
-  </picture>
-</a>
+I built SpanPic to answer a question that comes up in code review. If a request got faster, which part actually changed? Sometimes two calls just started running at the same time. You can [move one call yourself](https://rubyxbtc.github.io/spanpic/?lang=en-US) and watch the total drop by 360 ms in the sample.
 
-For model calls, I use the same timeline to check retries, tokens and cost. You can open the report offline or copy a short summary for a coding assistant.
+The same project now includes a folder scanner and a way to compare test runs. I like keeping the failure count next to the timing. A faster run means very little if it skipped half the work.
+
+<details>
+<summary>Watch the two calls overlap</summary>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/compare.png"><img src="./art/compare.gif" width="100%" alt="1,040 ms → 680 ms"></picture>
+
+</details>
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/branch.png"><img src="./art/branch.gif" width="30" height="30" align="absmiddle" alt=""></picture> Other open source work
 
