@@ -5,50 +5,25 @@
 
 English (US) · [Bahasa Indonesia](https://github.com/rubyxbtc/rubyxbtc/blob/main/README.id.md)
 
-I’m Langit, a backend developer in Jakarta. I work mostly in Python and TypeScript. Lately I’ve been looking at the time between clicking Send and seeing the first few words of a model’s reply.
+I’m Langit Tahta Widodo, a backend developer in Jakarta. I work with Python and TypeScript on APIs and applications that use language models.
+
+One question I keep coming back to is how long someone waits for the first word of a reply. A single request time hides quite a bit of work, from looking up context to waiting for the model.
 
 **Work and collaboration** · [elangblogwp@gmail.com](mailto:elangblogwp@gmail.com)
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/pulse.png"><img src="./art/pulse.gif" width="30" height="30" align="absmiddle" alt=""></picture> [SpanPic](https://github.com/rubyxbtc/spanpic)
+## [SpanPic](https://github.com/rubyxbtc/spanpic)
 
-[![SpanPic](https://rubyxbtc.github.io/spanpic/cover.jpg)](https://github.com/rubyxbtc/spanpic)
+[![SpanPic request timings](https://rubyxbtc.github.io/spanpic/cover.jpg)](https://rubyxbtc.github.io/spanpic/?lang=en-US)
 
-**[Try the comparison](https://rubyxbtc.github.io/spanpic/lab.html?lang=en-US#review)** · [Open workbench](https://rubyxbtc.github.io/spanpic/lab.html?lang=en-US) · [Downloads](https://github.com/rubyxbtc/spanpic/releases/latest) · [Guide](https://rubyxbtc.github.io/spanpic/docs.html?lang=en-US)
+I built SpanPic to see where that time goes. Open a trace in your browser and follow a request across calls. If two calls overlap, you can see why adding their durations gives a different answer from the time you waited.
 
-I built SpanPic to answer a question that comes up in code review. If a request got faster, which part actually changed? Sometimes two calls just started running at the same time. You can [move one call yourself](https://rubyxbtc.github.io/spanpic/?lang=en-US) and watch the total drop by 360 ms in the sample.
+I also use the workbench to compare test runs. When a patch looks faster, the first thing I check is whether the same tests ran.
 
-The same project now includes a folder scanner and a way to compare test runs. I like keeping the failure count next to the timing. A faster run means very little if it skipped half the work.
+[Try SpanPic](https://rubyxbtc.github.io/spanpic/?lang=en-US) · [Compare tests](https://rubyxbtc.github.io/spanpic/lab.html?lang=en-US#review) · [Guide](https://rubyxbtc.github.io/spanpic/docs.html?lang=en-US) · [Downloads](https://github.com/rubyxbtc/spanpic/releases/latest)
 
-<details>
-<summary>Watch the two calls overlap</summary>
+## A timing example for mini-swe-agent
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/compare.png"><img src="./art/compare.gif" width="100%" alt="1,040 ms → 680 ms"></picture>
-
-</details>
-
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/branch.png"><img src="./art/branch.gif" width="30" height="30" align="absmiddle" alt=""></picture> Other open source work
-
-I proposed a [timing example for mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent/pull/1075) that separates model time from command execution. The last command was easy to miss because the environment can end a run by raising an exception. Recording the duration in a `finally` block keeps that last measurement.
-
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/shell.png"><img src="./art/shell.gif" width="30" height="30" align="absmiddle" alt=""></picture> On my desk
-
-Python, FastAPI, asyncio, Node.js, TypeScript, Playwright, GitHub Actions.
-
-<details>
-<summary>GitHub activity and languages</summary>
-
-<img src="./activity.svg" width="100%" alt="Contribution calendar, current streak and top languages in my public repositories, excluding forks from repository totals.">
-
-[How the chart is built](./activity.py)
-
-</details>
-
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/bloom.png"><img src="./art/bloom.gif" width="28" height="28" align="absmiddle" alt=""></picture>
-  &nbsp; <a href="https://github.com/rubyxbtc?tab=repositories">Repositories</a>
-  &nbsp; · &nbsp; <a href="https://github.com/search?q=is%3Apr+author%3Arubyxbtc&amp;type=pullrequests">Pull requests</a>
-  &nbsp; · &nbsp; <a href="https://github.com/rubyxbtc/spanpic/discussions">Discuss SpanPic</a>
-</p>
+In [this pull request](https://github.com/SWE-agent/mini-swe-agent/pull/1075), I proposed measuring model calls and command execution separately. The last command can end the run by raising an exception. A small `finally` block keeps its timing in the report even then.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./art/midnight.jpg">

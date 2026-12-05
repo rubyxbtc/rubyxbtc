@@ -1,0 +1,24 @@
+name: Profile links
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  readmes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check images, language links and project links in both versions
+        shell: python
+        run: |
+          import re
+          from pathlib import Path
+          for name, other in [('README.md', 'README.id.md'), ('README.id.md', 'README.md')]:
+              text = Path(name).read_text()
+              for link in [other, 'https://github.com/rubyxbtc/spanpic', 'https://rubyxbtc.github.io/spanpic/']:
+                  assert link in text, (name, link)
+              images = re.findall(r'(?:src|srcset)="(\./[^"]+)"', text)
+              assert images, name
+              for image in images:
+                  assert Path(image).is_file(), (name, image)
